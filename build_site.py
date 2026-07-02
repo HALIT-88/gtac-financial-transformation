@@ -33,7 +33,7 @@ def build():
     <section class="teal-hero">
         <div class="container teal-hero-top reveal">
             <img src="assets/images/stars-badge.png" alt="GTAC — Great Times Are Coming Financial" class="teal-logo">
-            <a href="#packages" class="pill-btn-dark">Credit Improvement Opportunity</a>
+            <a href="#credit-improvement" class="pill-btn-dark">Credit Improvement Opportunity</a>
         </div>
         <div class="container teal-hero-headlines reveal">
             <h1>Financial Literacy First</h1>
@@ -62,7 +62,7 @@ def build():
         </div>
     </section>
 
-    <section class="teal-band reveal">
+    <section class="teal-band reveal" id="credit-improvement">
         <div class="container">
             <h2>Credit Improvement Opportunity</h2>
         </div>
