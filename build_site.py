@@ -28,37 +28,50 @@ FOOT = """<script src="assets/js/main.js"></script>
 
 
 def build():
-    body = f"""    <section class="hero">
-        <div class="container">
-            <img src="assets/images/stars-badge.png" alt="GTAC — Great Times Are Coming Financial" class="brand-logo reveal">
-            <div class="eyebrow-row reveal">
-                <span class="eyebrow-chip">Credit Improvement Opportunity</span>
-                <span class="eyebrow-chip">Financial Literacy First — Credit Rebuilding Second</span>
-                <span class="eyebrow-chip">6-Month Satisfaction Guarantee</span>
-            </div>
-            <h1 class="reveal">Your Financial Transformation Is Our Promise!</h1>
-            <p class="lead reveal">Master Your Money. Strengthen Your Credit. Transform Your Future.</p>
+    body = f"""    <div class="top-bar"></div>
+
+    <section class="teal-hero">
+        <div class="container teal-hero-top reveal">
+            <img src="assets/images/stars-badge.png" alt="GTAC — Great Times Are Coming Financial" class="teal-logo">
+            <a href="#packages" class="pill-btn-dark">Credit Improvement Opportunity</a>
+        </div>
+        <div class="container teal-hero-headlines reveal">
+            <h1>Financial Literacy First</h1>
+            <h1>Credit Rebuilding Second</h1>
+            <h2>(Complimentary Foundation Support)</h2>
+            <h2 class="light">6-Month Satisfaction Guarantee</h2>
+        </div>
+    </section>
+
+    <section class="section" style="padding-bottom:30px;">
+        <div class="container" style="text-align:center;">
+            <h2 class="reveal" style="font-size:2.2rem;margin-bottom:30px;">Your Financial Transformation Is Our Promise!</h2>
 
             <div class="video-wrap reveal">
                 <iframe src="https://www.youtube.com/embed/{YOUTUBE_ID}" title="GTAC Financial Transformation" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
             </div>
 
+            <p class="lead reveal" style="margin-top:30px;color:var(--teal-dark);font-weight:600;">Master Your Money. Strengthen Your Credit. Transform Your Future.</p>
+            <h3 class="reveal" style="font-size:1.4rem;margin:14px auto;">Your Financial Transformation Is Our Promise!</h3>
+
             <div class="hero-body reveal">
                 <p>The most powerful financial literacy membership in America — backed by <b>FREE credit repair &amp; credit-building support from the GTAC Foundation.</b></p>
                 <p>You get the <b>education</b>, <b>roadmaps</b>, and <b>hands-on support</b> to take control of your <b>financial life</b>… and while you learn, <b>our nonprofit Foundation works behind the scenes to help repair, rebuild, and enhance your credit profile at no extra cost.</b></p>
             </div>
-
-            <div class="btn-group reveal" style="margin-top:30px;">
-                <a href="#packages" class="btn btn-primary">Browse Our Packages</a>
-            </div>
+            <p class="reveal" style="text-align:center;font-weight:700;margin-top:18px;">CTA: Start Your Financial Transformation</p>
         </div>
     </section>
 
-    <section class="section alt">
+    <section class="teal-band reveal">
+        <div class="container">
+            <h2>Credit Improvement Opportunity</h2>
+        </div>
+    </section>
+
+    <section class="section alt" style="padding-top:0;margin-top:-70px;">
         <div class="container">
             <div class="eligibility-card reveal">
                 <img src="assets/images/img-phone-selfie.png" alt="Excited GTAC member">
-                <div class="section-tag">Credit Improvement Opportunity</div>
                 <h2 class="section-title" style="font-size:1.8rem;">Free Financial Education – Limited to 10 People</h2>
                 <p class="section-subtitle">GTAC is offering a limited credit improvement opportunity through a financial education–based program, available to 10 selected participants only.</p>
                 <p class="section-subtitle" style="margin-top:14px;">This opportunity is designed for individuals who want to improve their credit readiness in preparation for buying a car or a home, using structured education, guidance, and financial tools.</p>
@@ -79,8 +92,18 @@ def build():
                 </div>
 
                 <div style="text-align:center;margin-top:26px;">
-                    <a href="#packages" class="btn btn-primary" style="background:var(--navy);">Browse Our Packages</a>
+                    <a href="#packages" class="btn btn-primary" style="background:var(--navy);width:100%;justify-content:center;">Browse Our Packages</a>
                 </div>
+            </div>
+
+            <div class="checklist-row reveal">
+                <ul>
+                    <li>Financial Literacy First</li>
+                    <li>Complimentary Credit Enhancement</li>
+                    <li>Nonprofit Foundation Support</li>
+                    <li>6-Month Satisfaction Guarantee</li>
+                </ul>
+                <img src="assets/images/stars-badge.png" alt="GTAC">
             </div>
         </div>
     </section>
@@ -140,21 +163,31 @@ def build():
                 <div class="advantage-media"><img src="assets/images/img-credit-score.jpg" alt="Excellent credit score"></div>
             </div>
 
-            <div class="advantage-item reveal">
-                <div class="advantage-text">
-                    <div class="advantage-num">4</div>
-                    <h3>You're Not Doing This Alone</h3>
-                    <p>Most people struggle because they lack: a plan, guidance, support, accountability.</p>
-                    <p style="margin-top:10px;font-weight:700;color:var(--navy);">At GTAC, You Get:</p>
-                    <ul>
-                        <li>A roadmap</li>
-                        <li>A support team</li>
-                        <li>A member community</li>
-                        <li>A nonprofit foundation helping you behind the scenes</li>
-                    </ul>
-                    <p>You get the complete system you always needed.</p>
+            <div class="advantage-full reveal">
+                <div class="advantage-num">4</div>
+                <h3 style="text-align:center;">You're Not Doing This Alone</h3>
+                <p class="section-subtitle" style="text-align:center;margin:0 auto 24px;">Most people struggle because they lack a plan, guidance, support, and accountability.</p>
+                <div class="compare-grid">
+                    <div class="compare-box compare-bad">
+                        <h4>Most People Struggle Because They Lack</h4>
+                        <ul>
+                            <li>A plan</li>
+                            <li>Guidance</li>
+                            <li>Support</li>
+                            <li>Accountability</li>
+                        </ul>
+                    </div>
+                    <div class="compare-box compare-good">
+                        <h4>At GTAC, You Get</h4>
+                        <ul>
+                            <li>A roadmap</li>
+                            <li>A support team</li>
+                            <li>A member community</li>
+                            <li>A nonprofit foundation helping you behind the scenes</li>
+                        </ul>
+                    </div>
                 </div>
-                <div class="advantage-media"><img src="assets/images/img-handshake-gtac.jpg" alt="Support team"></div>
+                <p style="text-align:center;margin-top:20px;font-weight:700;">You get the complete system you always needed.</p>
             </div>
 
             <div class="advantage-item reveal" style="margin-bottom:40px;">
