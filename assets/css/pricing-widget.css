@@ -1,0 +1,325 @@
+
+    @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap');
+
+    .gtac-packages{
+      --brand:#03afa5;
+      --text:#000000;
+      --bg0:#ffffff;
+      --bg1:#f7fbfb;
+      --card:rgba(255,255,255,.96);
+      --border:rgba(0,0,0,.10);
+      --radius:18px;
+      --radius-lg:22px;
+      --shadow:0 12px 34px rgba(0,0,0,.10);
+      --shadow-lg:0 20px 58px rgba(0,0,0,.14);
+      --btn-radius:14px;
+      --btn-pad-y:14px;
+      --btn-pad-x:16px;
+      --btn-font:15.5px;
+      --max:1200px;
+
+      color:var(--text);
+      font-family:'Inter', ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Ubuntu, Cantarell, Noto Sans, Helvetica, Arial;
+      background:
+        radial-gradient(900px 520px at 18% 8%, rgba(3,175,165,.10), transparent 55%),
+        radial-gradient(780px 520px at 88% 14%, rgba(3,175,165,.06), transparent 56%),
+        linear-gradient(180deg, var(--bg0), var(--bg1));
+      border-radius:18px;
+      padding:18px 0 8px;
+      position:relative;
+      overflow:visible;
+    }
+
+    .gtac-packages::before{
+      content:"";
+      position:absolute;
+      inset:0 0 auto 0;
+      height:140px;
+      background:linear-gradient(90deg, rgba(3,175,165,.22), rgba(59,130,246,.10), rgba(168,85,247,.10));
+      opacity:.55;
+      pointer-events:none;
+      z-index:0;
+      border-radius:18px;
+    }
+
+    .gtac-packages *{ box-sizing:border-box; }
+
+    .gtac-packages .wrap{
+      max-width:var(--max);
+      margin:10px auto 0;
+      padding:0 18px 18px;
+      position:relative;
+      z-index:1;
+    }
+
+    .gtac-packages .grid{
+      display:grid;
+      grid-template-columns:repeat(6, minmax(0, 1fr));
+      gap:18px;
+      align-items:stretch;
+      padding:10px 8px 18px;
+    }
+
+    .gtac-packages .card{
+      grid-column:span 2;
+      display:flex;
+      flex-direction:column;
+      padding:22px;
+      border-radius:var(--radius-lg);
+      background:var(--card);
+      border:1px solid var(--border);
+      box-shadow:var(--shadow);
+      position:relative;
+      overflow:visible;
+      transition: transform .18s ease, box-shadow .18s ease, border-color .18s ease;
+      z-index:1;
+    }
+
+    .gtac-packages .card:hover{
+      transform:translateY(-4px);
+      border-color:rgba(3,175,165,.45);
+      box-shadow:var(--shadow-lg);
+    }
+
+    .gtac-packages .card:nth-child(4){
+      grid-column:2 / span 2;
+    }
+    .gtac-packages .card:nth-child(5){
+      grid-column:4 / span 2;
+    }
+
+    .gtac-packages .hdr{
+      display:flex;
+      align-items:center;
+      justify-content:space-between;
+      gap:10px;
+      flex-wrap:wrap;
+      margin-bottom:10px;
+      position:relative;
+      z-index:1;
+    }
+
+    .gtac-packages .chip,
+    .gtac-packages .chip-alt{
+      font-size:12px;
+      padding:6px 12px;
+      border-radius:999px;
+      border:1px solid rgba(0,0,0,.12);
+      white-space:nowrap;
+      letter-spacing:.2px;
+      font-weight:600;
+      color:var(--brand);
+      background:rgba(3,175,165,.10);
+    }
+
+    .gtac-packages .chip-alt{
+      color:var(--brand);
+      background:rgba(3,175,165,.06);
+    }
+
+    .gtac-packages .plan-title{
+      margin:8px 0 10px;
+      font-size:21px;
+      line-height:1.2;
+      font-weight:700;
+      letter-spacing:-.2px;
+      color:var(--brand);
+    }
+
+    .gtac-packages .price{
+      margin:0 0 14px;
+      padding:14px 14px;
+      border-radius:16px;
+      border:1px solid rgba(3,175,165,.20);
+      background:rgba(3,175,165,.04);
+      font-size:14px;
+      line-height:1.8;
+      color:var(--text);
+      font-weight:400;
+    }
+
+    .gtac-packages .strike{
+      color:#000000;
+      text-decoration:line-through;
+      font-weight:400;
+    }
+
+    .gtac-packages .section-title{
+      margin:14px 0 8px;
+      font-weight:600;
+      color:var(--brand);
+      font-size:13px;
+      letter-spacing:.6px;
+      text-transform:uppercase;
+    }
+
+    .gtac-packages .muted{
+      color:#000000;
+      font-size:13.5px;
+      margin-top:12px;
+      line-height:1.55;
+      font-weight:400;
+    }
+
+    .gtac-packages ul{
+      margin:0 0 10px 0;
+      padding:0;
+      list-style:none;
+    }
+
+    .gtac-packages li{
+      margin:8px 0;
+      padding-left:22px;
+      line-height:1.5;
+      color:#000000;
+      font-size:14px;
+      font-weight:400;
+      position:relative;
+    }
+
+    .gtac-packages li::before{
+      content:"";
+      width:10px;
+      height:10px;
+      border-radius:999px;
+      position:absolute;
+      left:0;
+      top:.45em;
+      background:rgba(3,175,165,.22);
+      border:2px solid rgba(3,175,165,.70);
+      box-shadow:0 0 0 3px rgba(3,175,165,.10);
+    }
+
+    .gtac-packages .spacer{ margin-top:16px; }
+
+    /* Buttons */
+    .gtac-packages a.btn,
+    .gtac-packages a.pay-btn,
+    .gtac-packages .btn,
+    .gtac-packages .pay-btn{
+      display:inline-flex;
+      justify-content:center;
+      align-items:center;
+      width:100%;
+      padding:var(--btn-pad-y) var(--btn-pad-x);
+      border-radius:var(--btn-radius);
+      border:1px solid var(--brand) !important;
+      background:var(--brand) !important;
+      color:#fff !important;
+      font-weight:600;
+      font-size:var(--btn-font);
+      text-decoration:none !important;
+      cursor:pointer;
+      transition: transform .14s ease, box-shadow .14s ease, filter .14s ease, border-color .14s ease;
+      box-shadow:0 12px 26px rgba(3,175,165,.18) !important;
+      white-space:nowrap;
+    }
+
+    .gtac-packages a.btn:hover,
+    .gtac-packages a.pay-btn:hover,
+    .gtac-packages a.btn:focus-visible,
+    .gtac-packages a.pay-btn:focus-visible,
+    .gtac-packages .btn:hover,
+    .gtac-packages .pay-btn:hover,
+    .gtac-packages .btn:focus-visible,
+    .gtac-packages .pay-btn:focus-visible{
+      transform:translateY(-2px);
+      border-color:var(--brand) !important;
+      box-shadow:
+        0 16px 40px rgba(0,0,0,.14),
+        0 0 0 4px rgba(3,175,165,.18) !important;
+      outline:none !important;
+    }
+
+    .gtac-packages .pay-block{
+      margin-top:16px;
+      padding:14px;
+      border:1px solid rgba(0,0,0,.10);
+      border-radius:18px;
+      background:rgba(255,255,255,.70);
+    }
+
+    .gtac-packages .pay-head{
+      font-weight:600;
+      color:var(--brand);
+      font-size:13px;
+      margin:0 0 10px;
+      display:flex;
+      align-items:center;
+      gap:10px;
+      letter-spacing:.2px;
+    }
+
+    .gtac-packages .pay-head::before{
+      content:"";
+      width:10px; height:10px;
+      border-radius:999px;
+      background:rgba(3,175,165,.55);
+      box-shadow:0 0 0 4px rgba(3,175,165,.12);
+    }
+
+    .gtac-packages .pay-grid{
+      display:grid;
+      grid-template-columns:1fr;
+      gap:10px;
+    }
+
+    /* Dropdowns */
+    .gtac-packages details{ margin:0; }
+    .gtac-packages summary{
+      list-style:none;
+      cursor:pointer;
+    }
+    .gtac-packages summary::-webkit-details-marker{ display:none; }
+
+    .gtac-packages .feature summary{
+      display:flex;
+      align-items:center;
+      justify-content:space-between;
+      gap:10px;
+      padding-right:6px;
+    }
+
+    .gtac-packages .feature summary::after{
+      content:"+";
+      font-weight:700;
+      color:var(--brand);
+      font-size:20px;
+      line-height:1;
+    }
+
+    .gtac-packages details[open].feature summary::after{
+      content:"–";
+    }
+
+    @media (max-width: 1100px){
+      .gtac-packages .grid{
+        grid-template-columns:repeat(2, minmax(0, 1fr));
+      }
+      .gtac-packages .card{
+        grid-column:span 1;
+      }
+      .gtac-packages .card:nth-child(4),
+      .gtac-packages .card:nth-child(5){
+        grid-column:auto;
+      }
+    }
+
+    @media (max-width: 700px){
+      .gtac-packages .grid{
+        grid-template-columns:1fr;
+      }
+      .gtac-packages .card{
+        grid-column:span 1;
+      }
+    }
+
+    @media (prefers-reduced-motion:reduce){
+      .gtac-packages .card,
+      .gtac-packages a.btn,
+      .gtac-packages a.pay-btn,
+      .gtac-packages .btn,
+      .gtac-packages .pay-btn{ transition:none !important; }
+      .gtac-packages .card:hover{ transform:none; }
+    }
+  
