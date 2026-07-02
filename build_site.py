@@ -116,20 +116,17 @@ def build():
                 <p class="section-subtitle">GTAC gives you a complete system that combines financial education, personalized planning, and free credit support from our nonprofit — all working together to help you change your financial life for good.</p>
             </div>
 
-            <div class="advantage-item reveal">
-                <div class="advantage-text">
-                    <div class="advantage-num">1</div>
-                    <h3>You Get the Financial Education You Never Received</h3>
-                    <p>Simple, step-by-step tools that teach you:</p>
-                    <ul>
-                        <li>How credit actually works</li>
-                        <li>How lenders evaluate applicants</li>
-                        <li>How to prepare for major milestones</li>
-                        <li>How to protect and grow your financial health</li>
-                    </ul>
-                    <p>We make financial literacy easy to understand and easy to apply.</p>
-                </div>
-                <div class="advantage-media"><img src="assets/images/img-phone-selfie.png" alt="Financial education"></div>
+            <div class="advantage-full reveal">
+                <div class="advantage-num">1</div>
+                <h3 style="text-align:center;">You Get the Financial Education You Never Received</h3>
+                <p class="section-subtitle" style="text-align:center;margin:0 auto 10px;">Simple, step-by-step tools that teach you:</p>
+                <ul class="centered-list">
+                    <li>How credit actually works</li>
+                    <li>How lenders evaluate applicants</li>
+                    <li>How to prepare for major milestones</li>
+                    <li>How to protect and grow your financial health</li>
+                </ul>
+                <p style="text-align:center;margin-top:14px;">We make financial literacy easy to understand and easy to apply.</p>
             </div>
 
             <div class="advantage-item reveal">

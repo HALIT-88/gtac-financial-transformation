@@ -111,6 +111,10 @@ h1, h2, h3, h4 {
 
 /* ===== ADVANTAGE FULL-WIDTH (comparison) ===== */
 .advantage-full { max-width: 900px; margin: 0 auto 70px; }
+.centered-list { display: inline-flex; flex-direction: column; gap: 8px; margin: 14px auto 0; text-align: left; }
+.centered-list li { padding-left: 24px; position: relative; color: var(--navy); font-size: 0.94rem; }
+.centered-list li::before { content: '•'; position: absolute; left: 4px; color: var(--teal); font-weight: 800; }
+.advantage-full > p.section-subtitle, .advantage-full > ul.centered-list { display: block; width: fit-content; margin-left: auto; margin-right: auto; }
 .compare-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
 .compare-box { border-radius: 16px; padding: 26px; }
 .compare-box h4 { font-size: 0.95rem; margin-bottom: 14px; }
